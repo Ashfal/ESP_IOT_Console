@@ -19,7 +19,7 @@ PubSubClient client(espClient);
 
 //time
 WiFiUDP ntpUDP;
-NTPClient timeClient(ntpUDP, "10.10.0.80");
+NTPClient timeClient(ntpUDP, "pool.ntp.org"); //ntp server, you can use your local ntp server
 
 //Week Days
 String weekDays[7]={"MIN", "SEN", "SEL", "RAB", "KAM", "JUM", "SAB"};
@@ -47,9 +47,9 @@ void demoAxis(byte menuSelec);
 
 // Wifi Setting
 
-const char* ssid = "IOT";
-const char* password = "78789878";
-const char* mqtt_server = "10.10.0.80";
+const char* ssid = "enter your wifi ssid"; //wifi ssid
+const char* password = "enter your wifi password";//wifi password
+const char* mqtt_server = "enter your mqtt server";//mqtt server
 
 //Menu Item
 
